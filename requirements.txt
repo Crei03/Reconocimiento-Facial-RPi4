@@ -1,0 +1,13 @@
+Flask
+requests
+mtcnn
+opencv-python
+sounddevice
+vosk
+ultralytics
+RPi.GPIO
+numpy
+python-dotenv
+facenet_pytorch
+tensorflow
+flask_cors
